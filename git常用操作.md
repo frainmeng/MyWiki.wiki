@@ -2,8 +2,8 @@
 ## 标签tag
 - 添加tag
     ```
-     git tag v1.1.0
-     git push --tags
+     `git tag v1.1.0`
+     `git push --tags`
     ````
 - 删除tag
     ```
