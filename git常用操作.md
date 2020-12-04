@@ -6,5 +6,7 @@
      git push --tags
     ````
 - 删除tag
-  * `git tag -d v1.1.1`
-  * `git push origin :refs/tags/v1.1.1`
+    ```
+     git tag -d v1.1.1
+     git push origin :refs/tags/v1.1.1
+    ```
