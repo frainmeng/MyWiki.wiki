@@ -1,5 +1,5 @@
 # git
-### tag
+# 标签tag
 - 添加tag
   * `git tag v1.1.0`
   * `git push --tags`
