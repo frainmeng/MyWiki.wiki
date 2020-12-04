@@ -4,5 +4,9 @@
     ```
      go mod init github.com/frainmeng/gomodulesdemo
     ````
+- 删除mod缓存
+    ```
+     go clean -modcache
+    ````
 # 测试 go test
 
