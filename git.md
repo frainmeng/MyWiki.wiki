@@ -1,5 +1,9 @@
 # git
 ## 标签tag
+- 查看tag
+    ```
+     git tag
+    ```
 - 添加tag
     ```perl
      git tag v1.1.0
