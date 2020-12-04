@@ -1,6 +1,6 @@
 # git
 ### tag
-- 添加tag 
+- 添加tag\n
   `git tag v1.1.0`
   `git push --tags`
 - 删除tag
