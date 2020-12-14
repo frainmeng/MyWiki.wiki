@@ -14,3 +14,9 @@
      git tag -d v1.1.1
      git push origin :refs/tags/v1.1.1
     ```
+## 版本回退
+    ```perl
+     git log --pretty=oneline
+     git reset --hard ${commitId}
+     git push -f
+    ```
