@@ -15,8 +15,16 @@
      git push origin :refs/tags/v1.1.1
     ```
 ## 版本回退
+1. 查看log
     ```perl
      git log --pretty=oneline
-     git reset --hard ${commitId}
+    ``` 
+1. reset head
+    ```perl
+     git reset --hard 45ab25eaf2f28a72e57c4022a77d5727e9fbe99e
+    ``` 
+1. push到远程
+    ```perl
      git push -f
-    ```
+    ``` 
+
