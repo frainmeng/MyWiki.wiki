@@ -2,7 +2,9 @@
 
 ## 检出分支
 - 检出远程分支
-
+```
+git checkout -b release origin/release
+```
 ## 标签tag
 - 查看tag
     ```
